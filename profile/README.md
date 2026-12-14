@@ -12,6 +12,10 @@
 
 ---
 
+## ePaperclip
+
+**Flagship project.** [ePaperclip](https://github.com/OpenSourcx/papercliped-engine) is the self-hosted console and host service for running Paperclip-backed agent workloads on Proxmox VE. It brings together scoped host access, isolated workloads, and Worker Fabric for machines you operate. [Read the project and release status](https://github.com/OpenSourcx/papercliped-engine#readme).
+
 ## Papercliped
 
 Run your [Paperclip](https://github.com/paperclipai/paperclip) from Claude, ChatGPT, Codex or any MCP app. Check on agents, assign work, decide approvals and get status, cost and activity reports in plain language, without opening the dashboard.
